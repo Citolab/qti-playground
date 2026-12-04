@@ -39,6 +39,9 @@ const AiConvertPage = lazy(() =>
 const AssessmentPage = lazy(() =>
   import("./pages/assessment").then((m) => ({ default: m.AssessmentPage })),
 );
+const CheckPackagePage = lazy(() =>
+  import("./pages/check-package").then((m) => ({ default: m.CheckPackagePage })),
+);
 const ToolsPage = lazy(() =>
   import("./pages/tools").then((m) => ({ default: m.ToolsPage })),
 );
@@ -85,6 +88,7 @@ export function App() {
           <Route path="/modify" element={<ModifyPackagePage />} />
           <Route path="/ai-convert" element={<AiConvertPage />} />
           <Route path="/tools" element={<ToolsPage />} />
+          <Route path="/check" element={<CheckPackagePage />} />
           <Route path="/quest" element={<QuestPage />} />
           <Route path="/assessment" element={<AssessmentRoute />} />
           <Route path="/assessment/:assessmentId" element={<AssessmentRoute />} />

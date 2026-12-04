@@ -8,6 +8,7 @@ import {
   Gamepad2,
   PackageOpen,
   Repeat,
+  ShieldCheck,
   Terminal,
   Wrench,
   type LucideIcon,
@@ -32,6 +33,13 @@ const PLAYGROUND_TOOLS: PlaygroundTool[] = [
       "Upgrade a QTI 2.x package to QTI 3 or back, strip media, pick items, and export to Word or PDF.",
     href: "/modify",
     icon: PackageOpen,
+  },
+  {
+    name: "Check package",
+    description:
+      "Validate a package against the XSD and QTI rules: scoring logic, unused variables, conflicting settings, redundant markup.",
+    href: "/check",
+    icon: ShieldCheck,
   },
   {
     name: "Convert item",
